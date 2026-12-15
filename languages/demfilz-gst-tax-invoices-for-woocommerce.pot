@@ -1,0 +1,812 @@
+# Copyright (C) 2026 Demfilz
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Demfilz GST Tax Invoices for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/demfilz-gst-tax-invoices-for-woocommerce\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-01T03:41:23+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: demfilz-gst-tax-invoices-for-woocommerce\n"
+
+#. Plugin Name of the plugin
+#: demfilz-gst-tax-invoices-for-woocommerce.php
+#: includes/class-dgti-privacy.php:35
+msgid "Demfilz GST Tax Invoices for WooCommerce"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: demfilz-gst-tax-invoices-for-woocommerce.php
+msgid "https://demfilz.com/gst-tax-invoices-for-woocommerce"
+msgstr ""
+
+#. Description of the plugin
+#: demfilz-gst-tax-invoices-for-woocommerce.php
+msgid "Australian GST tax invoices and adjustment notes as PDFs: sequential numbers, seller and buyer ABN, GST per line, email attachments, My Account downloads and a GST register."
+msgstr ""
+
+#. Author of the plugin
+#: demfilz-gst-tax-invoices-for-woocommerce.php
+msgid "Demfilz"
+msgstr ""
+
+#. Author URI of the plugin
+#: demfilz-gst-tax-invoices-for-woocommerce.php
+msgid "https://demfilz.com"
+msgstr ""
+
+#: demfilz-gst-tax-invoices-for-woocommerce.php:56
+msgid "Demfilz GST Tax Invoices for WooCommerce requires WooCommerce to be installed and active."
+msgstr ""
+
+#: includes/class-dgti-admin.php:61
+msgid "Choose a logo"
+msgstr ""
+
+#: includes/class-dgti-admin.php:62
+msgid "Use this image"
+msgstr ""
+
+#: includes/class-dgti-admin.php:75
+#: includes/class-dgti-admin.php:252
+#: includes/class-dgti-admin.php:256
+#: includes/class-dgti-strings.php:24
+msgid "Tax invoice"
+msgstr ""
+
+#: includes/class-dgti-admin.php:110
+msgid "Tax invoice issued."
+msgstr ""
+
+#: includes/class-dgti-admin.php:111
+msgid "Invoice emailed to the customer."
+msgstr ""
+
+#: includes/class-dgti-admin.php:112
+msgid "That did not work. See WooCommerce > Status > Logs."
+msgstr ""
+
+#: includes/class-dgti-admin.php:118
+msgid "No tax invoice yet."
+msgstr ""
+
+#. translators: %s: list of order statuses.
+#: includes/class-dgti-admin.php:125
+#, php-format
+msgid "Issued automatically at: %s."
+msgstr ""
+
+#: includes/class-dgti-admin.php:128
+msgid "Issue tax invoice now"
+msgstr ""
+
+#: includes/class-dgti-admin.php:130
+msgid "Orders that are cancelled, failed or refunded do not get a tax invoice."
+msgstr ""
+
+#: includes/class-dgti-admin.php:151
+msgid "Email invoice to customer"
+msgstr ""
+
+#. translators: %s: adjustment note number.
+#: includes/class-dgti-admin.php:157
+#, php-format
+msgid "Adjustment note %s reversed this invoice when the order was cancelled. The order is active again but has no current tax invoice."
+msgstr ""
+
+#. translators: %s: amount.
+#: includes/class-dgti-admin.php:161
+#, php-format
+msgid "The invoice lines differ from the amount charged by %s (an order line this plugin cannot read, or totals not recalculated). Check the invoice."
+msgstr ""
+
+#: includes/class-dgti-admin.php:166
+msgid "This order was changed after its invoice was issued. The invoice keeps the amounts it was issued with; record a refund to issue an adjustment note."
+msgstr ""
+
+#: includes/class-dgti-admin.php:192
+#: includes/class-dgti-admin.php:210
+msgid "The link has expired. Go back, reload the order and try again."
+msgstr ""
+
+#: includes/class-dgti-admin.php:196
+#: includes/class-dgti-admin.php:214
+#: includes/class-dgti-register.php:264
+msgid "You are not allowed to do that."
+msgstr ""
+
+#: includes/class-dgti-admin.php:237
+msgid "Tax invoice emailed to the customer."
+msgstr ""
+
+#. translators: %s: invoice number.
+#: includes/class-dgti-admin.php:304
+#: includes/class-dgti-download.php:153
+#, php-format
+msgid "Download tax invoice %s"
+msgstr ""
+
+#: includes/class-dgti-admin.php:315
+msgid "Download tax invoices (PDF)"
+msgstr ""
+
+#: includes/class-dgti-admin.php:316
+msgid "Issue tax invoices"
+msgstr ""
+
+#: includes/class-dgti-admin.php:376
+msgid "None of the selected orders has a tax invoice yet."
+msgstr ""
+
+#: includes/class-dgti-admin.php:378
+msgid "The PDF could not be created. See WooCommerce > Status > Logs."
+msgstr ""
+
+#. translators: %d: number of orders.
+#: includes/class-dgti-admin.php:381
+#, php-format
+msgid "%d order has its tax invoice."
+msgid_plural "%d orders have their tax invoices."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-dgti-document.php:161
+msgid "Paid by gift card"
+msgstr ""
+
+#: includes/class-dgti-document.php:167
+msgid "Paid by store credit"
+msgstr ""
+
+#. translators: %s: shipping method name.
+#: includes/class-dgti-document.php:246
+#, php-format
+msgid "Shipping: %s"
+msgstr ""
+
+#. translators: %s: discount amount including GST.
+#: includes/class-dgti-document.php:290
+#, php-format
+msgid "Discount of %s included"
+msgstr ""
+
+#: includes/class-dgti-document.php:474
+msgid "Refund"
+msgstr ""
+
+#: includes/class-dgti-document.php:504
+msgid "Order cancelled: the sale did not go ahead"
+msgstr ""
+
+#. translators: %s: order status name.
+#: includes/class-dgti-document.php:515
+#, php-format
+msgid "Order %s"
+msgstr ""
+
+#: includes/class-dgti-download.php:107
+msgid "This document is not available."
+msgstr ""
+
+#: includes/class-dgti-download.php:111
+msgid "The PDF could not be created. The store has been told in its WooCommerce log."
+msgstr ""
+
+#: includes/class-dgti-download.php:185
+msgid "Tax documents"
+msgstr ""
+
+#. translators: %s: adjustment note number.
+#: includes/class-dgti-issuer.php:101
+#, php-format
+msgid "This order was cancelled after its tax invoice was issued, and adjustment note %s reversed that invoice. It is active again, but no new invoice is issued automatically: issue one for this sale outside the store, or create a new order."
+msgstr ""
+
+#. translators: 1: adjustment note number, 2: invoice number.
+#: includes/class-dgti-issuer.php:151
+#, php-format
+msgid "Order cancelled: adjustment note %1$s issued against tax invoice %2$s."
+msgstr ""
+
+#. translators: %s: adjustment note number.
+#: includes/class-dgti-issuer.php:168
+#, php-format
+msgid "A refund was deleted, but its adjustment note %s stays issued. If the refund did not happen, issue a new tax invoice for the difference outside this store."
+msgstr ""
+
+#. translators: %s: invoice number.
+#: includes/class-dgti-issuer.php:201
+#, php-format
+msgid "Tax invoice %s issued."
+msgstr ""
+
+#. translators: %s: invoice number.
+#: includes/class-dgti-issuer.php:255
+#, php-format
+msgid "No adjustment note for this refund: tax invoice %s is already fully adjusted."
+msgstr ""
+
+#. translators: 1: adjustment note number, 2: invoice number.
+#: includes/class-dgti-issuer.php:267
+#, php-format
+msgid "Adjustment note %1$s issued against tax invoice %2$s."
+msgstr ""
+
+#: includes/class-dgti-plugin.php:84
+#: includes/class-dgti-register.php:127
+msgid "Settings"
+msgstr ""
+
+#: includes/class-dgti-plugin.php:85
+msgid "Register"
+msgstr ""
+
+#: includes/class-dgti-privacy.php:36
+msgid "When you buy from us we issue a tax invoice that records your name, company, billing address, ABN (if you gave one) and what you bought. We keep these documents for as long as tax law requires us to keep business records, even if you ask us to delete your account."
+msgstr ""
+
+#: includes/class-dgti-privacy.php:49
+#: includes/class-dgti-privacy.php:63
+#: includes/class-dgti-privacy.php:91
+#: includes/class-dgti-register.php:33
+#: includes/class-dgti-register.php:126
+#: includes/class-dgti-settings-page.php:20
+msgid "Tax invoices"
+msgstr ""
+
+#: includes/class-dgti-privacy.php:95
+#: includes/class-dgti-register.php:177
+#: includes/class-dgti-strings.php:122
+msgid "Number"
+msgstr ""
+
+#: includes/class-dgti-privacy.php:99
+#: includes/class-dgti-register.php:179
+#: includes/class-dgti-strings.php:124
+msgid "Order"
+msgstr ""
+
+#: includes/class-dgti-privacy.php:103
+#: includes/class-dgti-register.php:180
+msgid "Customer"
+msgstr ""
+
+#: includes/class-dgti-privacy.php:107
+#: includes/class-dgti-register.php:181
+#: includes/class-dgti-settings-page.php:92
+#: includes/class-dgti-strings.php:121
+msgid "ABN"
+msgstr ""
+
+#: includes/class-dgti-privacy.php:111
+#: includes/class-dgti-register.php:184
+#: includes/class-dgti-strings.php:141
+msgid "Total"
+msgstr ""
+
+#. translators: %d: number of documents.
+#: includes/class-dgti-privacy.php:136
+#, php-format
+msgid "%d tax document was kept: tax invoices and adjustment notes are business records the store must keep."
+msgid_plural "%d tax documents were kept: tax invoices and adjustment notes are business records the store must keep."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-dgti-register.php:133
+msgid "From"
+msgstr ""
+
+#: includes/class-dgti-register.php:134
+msgid "To"
+msgstr ""
+
+#: includes/class-dgti-register.php:135
+#: includes/class-dgti-settings-page.php:285
+msgid "Show"
+msgstr ""
+
+#: includes/class-dgti-register.php:137
+msgid "All documents"
+msgstr ""
+
+#: includes/class-dgti-register.php:138
+#: includes/class-dgti-register.php:162
+msgid "Invoices"
+msgstr ""
+
+#: includes/class-dgti-register.php:139
+msgid "Adjustment notes"
+msgstr ""
+
+#: includes/class-dgti-register.php:142
+msgid "Filter"
+msgstr ""
+
+#: includes/class-dgti-register.php:158
+msgid "Export CSV"
+msgstr ""
+
+#: includes/class-dgti-register.php:163
+msgid "GST on invoices"
+msgstr ""
+
+#: includes/class-dgti-register.php:164
+msgid "GST on adjustment notes"
+msgstr ""
+
+#. translators: %d: number of adjustment notes.
+#: includes/class-dgti-register.php:167
+#, php-format
+msgid "%d note"
+msgid_plural "%d notes"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-dgti-register.php:170
+msgid "Net GST on documents issued"
+msgstr ""
+
+#: includes/class-dgti-register.php:172
+msgid "Totals of the documents issued in the period, by date of issue. A helper for your BAS, not a replacement for your accounting records: it does not know about sales made outside this store."
+msgstr ""
+
+#: includes/class-dgti-register.php:178
+#: includes/class-dgti-strings.php:123
+msgid "Date of issue"
+msgstr ""
+
+#: includes/class-dgti-register.php:182
+msgid "Excl. GST"
+msgstr ""
+
+#: includes/class-dgti-register.php:183
+#: includes/class-dgti-settings-page.php:136
+#: includes/class-dgti-strings.php:135
+#: includes/class-dgti-strings.php:139
+msgid "GST"
+msgstr ""
+
+#: includes/class-dgti-register.php:189
+msgid "No documents were issued in this period."
+msgstr ""
+
+#: includes/class-dgti-register.php:198
+msgid "Adjustment"
+msgstr ""
+
+#: includes/class-dgti-register.php:227
+msgid "Newer"
+msgstr ""
+
+#: includes/class-dgti-register.php:230
+msgid "Older"
+msgstr ""
+
+#: includes/class-dgti-settings-page.php:45
+msgid "Standard rate"
+msgstr ""
+
+#: includes/class-dgti-settings-page.php:78
+msgid "Your business"
+msgstr ""
+
+#: includes/class-dgti-settings-page.php:80
+msgid "Printed at the top of every tax invoice. Each document keeps the details it was issued with, so later changes here do not alter documents already issued."
+msgstr ""
+
+#: includes/class-dgti-settings-page.php:84
+msgid "Business name"
+msgstr ""
+
+#: includes/class-dgti-settings-page.php:89
+msgid "Legal or trading name. Empty = the site title."
+msgstr ""
+
+#: includes/class-dgti-settings-page.php:97
+msgid "Required on a tax invoice. Checked with the ABN check digits when you save."
+msgstr ""
+
+#: includes/class-dgti-settings-page.php:100
+msgid "Address"
+msgstr ""
+
+#: includes/class-dgti-settings-page.php:107
+#: includes/class-dgti-strings.php:160
+msgid "Phone"
+msgstr ""
+
+#: includes/class-dgti-settings-page.php:113
+#: includes/class-dgti-strings.php:161
+msgid "Email"
+msgstr ""
+
+#: includes/class-dgti-settings-page.php:117
+msgid "Optional. Printed on the documents only."
+msgstr ""
+
+#: includes/class-dgti-settings-page.php:120
+msgid "Website"
+msgstr ""
+
+#: includes/class-dgti-settings-page.php:126
+msgid "Logo"
+msgstr ""
+
+#: includes/class-dgti-settings-page.php:138
+msgid "This plugin prints what your store charged. Your tax settings and what you sell decide the GST; check them with your accountant."
+msgstr ""
+
+#: includes/class-dgti-settings-page.php:142
+msgid "Registered for GST"
+msgstr ""
+
+#: includes/class-dgti-settings-page.php:146
+msgid "The business is registered for GST"
+msgstr ""
+
+#: includes/class-dgti-settings-page.php:147
+msgid "Untick if it is not: documents are then headed \"Invoice\", show no GST and say that no GST has been charged."
+msgstr ""
+
+#: includes/class-dgti-settings-page.php:150
+msgid "GST amounts come from"
+msgstr ""
+
+#: includes/class-dgti-settings-page.php:155
+msgid "Automatic: WooCommerce taxes when they are enabled, otherwise one eleventh"
+msgstr ""
+
+#: includes/class-dgti-settings-page.php:156
+msgid "WooCommerce tax lines"
+msgstr ""
+
+#: includes/class-dgti-settings-page.php:157
+msgid "One eleventh of each taxable price (prices include GST, taxes off in WooCommerce)"
+msgstr ""
+
+#: includes/class-dgti-settings-page.php:159
+msgid "Use \"one eleventh\" only when your prices already include 10% GST and WooCommerce taxes are switched off."
+msgstr ""
+
+#: includes/class-dgti-settings-page.php:162
+msgid "GST-free tax classes"
+msgstr ""
+
+#: includes/class-dgti-settings-page.php:168
+msgid "One-eleventh mode only: products and fees in these tax classes are GST-free. Products with tax status \"None\" are always GST-free."
+msgstr ""
+
+#: includes/class-dgti-settings-page.php:171
+#: includes/class-dgti-strings.php:155
+msgid "Shipping"
+msgstr ""
+
+#: includes/class-dgti-settings-page.php:175
+msgid "Shipping includes GST (one-eleventh mode)"
+msgstr ""
+
+#: includes/class-dgti-settings-page.php:178
+msgid "Unit prices"
+msgstr ""
+
+#: includes/class-dgti-settings-page.php:183
+msgid "Show unit prices including GST"
+msgstr ""
+
+#: includes/class-dgti-settings-page.php:184
+msgid "Show unit prices excluding GST"
+msgstr ""
+
+#: includes/class-dgti-settings-page.php:188
+msgid "Customer ABN meta key"
+msgstr ""
+
+#: includes/class-dgti-settings-page.php:193
+msgid "The customer ABN is read from Demfilz ABN Validation automatically. If another plugin stores it, enter that order meta key."
+msgstr ""
+
+#: includes/class-dgti-settings-page.php:201
+msgid "Numbering and issuing"
+msgstr ""
+
+#: includes/class-dgti-settings-page.php:203
+msgid "Each order gets one invoice number, once. Numbers are never reused. Put {year} in a prefix to restart numbering each year."
+msgstr ""
+
+#: includes/class-dgti-settings-page.php:207
+msgid "Invoice prefix"
+msgstr ""
+
+#: includes/class-dgti-settings-page.php:213
+msgid "Next invoice number"
+msgstr ""
+
+#: includes/class-dgti-settings-page.php:219
+msgid "Adjustment note prefix"
+msgstr ""
+
+#: includes/class-dgti-settings-page.php:225
+msgid "Next adjustment note number"
+msgstr ""
+
+#: includes/class-dgti-settings-page.php:231
+msgid "Digits"
+msgstr ""
+
+#: includes/class-dgti-settings-page.php:239
+msgid "Zero padding: 5 gives INV-00042."
+msgstr ""
+
+#: includes/class-dgti-settings-page.php:242
+msgid "Issue the invoice when an order is"
+msgstr ""
+
+#: includes/class-dgti-settings-page.php:248
+msgid "On hold covers bank transfer orders, so the customer gets an invoice to pay. You can also issue an invoice by hand from the order screen."
+msgstr ""
+
+#: includes/class-dgti-settings-page.php:251
+msgid "Attach to emails"
+msgstr ""
+
+#: includes/class-dgti-settings-page.php:257
+msgid "The refunded order email carries the adjustment note of that refund."
+msgstr ""
+
+#: includes/class-dgti-settings-page.php:265
+msgid "Document content"
+msgstr ""
+
+#: includes/class-dgti-settings-page.php:270
+#: includes/class-dgti-strings.php:145
+msgid "How to pay"
+msgstr ""
+
+#: includes/class-dgti-settings-page.php:275
+msgid "Bank account, BPAY or other payment details. Printed only while an invoice has a balance due."
+msgstr ""
+
+#: includes/class-dgti-settings-page.php:278
+msgid "Footer note"
+msgstr ""
+
+#: includes/class-dgti-settings-page.php:289
+msgid "Product SKUs"
+msgstr ""
+
+#: includes/class-dgti-settings-page.php:296
+msgid "Delivery address when it differs from the billing address"
+msgstr ""
+
+#: includes/class-dgti-settings-page.php:303
+msgid "Customer email address"
+msgstr ""
+
+#: includes/class-dgti-settings-page.php:310
+msgid "Customer phone number"
+msgstr ""
+
+#: includes/class-dgti-settings-page.php:314
+msgid "Uninstall"
+msgstr ""
+
+#: includes/class-dgti-settings-page.php:318
+msgid "Delete every issued document and these settings when the plugin is deleted"
+msgstr ""
+
+#: includes/class-dgti-settings-page.php:319
+msgid "Leave this off: businesses must generally keep tax records for five years."
+msgstr ""
+
+#: includes/class-dgti-settings-page.php:347
+msgid "Choose image"
+msgstr ""
+
+#: includes/class-dgti-settings-page.php:348
+msgid "Remove"
+msgstr ""
+
+#: includes/class-dgti-settings-page.php:349
+msgid "JPEG or PNG works best. Shown up to 55 mm wide and 20 mm high."
+msgstr ""
+
+#. translators: %s: example number.
+#: includes/class-dgti-settings-page.php:374
+#, php-format
+msgid "The next one will be %s. It can move forward (to follow on from another system) but never back."
+msgstr ""
+
+#: includes/class-dgti-settings-page.php:422
+msgid "A next number cannot go back to a number already used or passed. It was left unchanged."
+msgstr ""
+
+#. translators: %s: the prefix used instead.
+#: includes/class-dgti-settings-page.php:452
+#, php-format
+msgid "Adjustment notes need a prefix of their own, so their numbers never match an invoice number. The adjustment note prefix is now %s."
+msgstr ""
+
+#: includes/class-dgti-settings-page.php:457
+msgid "The ABN does not pass the ABN check digit test. Check it for a typo."
+msgstr ""
+
+#: includes/class-dgti-settings-page.php:459
+msgid "Add your ABN: a tax invoice must show it."
+msgstr ""
+
+#: includes/class-dgti-strings.php:25
+msgid "Invoice"
+msgstr ""
+
+#: includes/class-dgti-strings.php:36
+msgid "Adjustment note"
+msgstr ""
+
+#: includes/class-dgti-strings.php:37
+msgid "Credit note"
+msgstr ""
+
+#: includes/class-dgti-strings.php:46
+msgid "Total price includes GST."
+msgstr ""
+
+#: includes/class-dgti-strings.php:55
+msgid "The refund includes GST."
+msgstr ""
+
+#: includes/class-dgti-strings.php:64
+msgid "The price reduction includes GST."
+msgstr ""
+
+#: includes/class-dgti-strings.php:75
+msgid "It reduces the price and the GST payable on that invoice by the amounts shown."
+msgstr ""
+
+#: includes/class-dgti-strings.php:77
+msgid "It reduces the price on that invoice by the amount shown."
+msgstr ""
+
+#: includes/class-dgti-strings.php:86
+msgid "* GST-free item. No GST is included in its price."
+msgstr ""
+
+#: includes/class-dgti-strings.php:95
+msgid "No GST has been charged. The supplier is not registered for GST."
+msgstr ""
+
+#. translators: %s: invoice number.
+#: includes/class-dgti-strings.php:108
+#, php-format
+msgid "This note adjusts tax invoice %s."
+msgstr ""
+
+#. translators: %s: invoice number.
+#: includes/class-dgti-strings.php:111
+#, php-format
+msgid "This note adjusts invoice %s."
+msgstr ""
+
+#: includes/class-dgti-strings.php:125
+msgid "Order date"
+msgstr ""
+
+#: includes/class-dgti-strings.php:126
+msgid "Purchase order"
+msgstr ""
+
+#: includes/class-dgti-strings.php:127
+msgid "Due date"
+msgstr ""
+
+#: includes/class-dgti-strings.php:128
+msgid "Bill to"
+msgstr ""
+
+#: includes/class-dgti-strings.php:129
+msgid "Ship to"
+msgstr ""
+
+#: includes/class-dgti-strings.php:130
+msgid "Description"
+msgstr ""
+
+#: includes/class-dgti-strings.php:131
+msgid "Qty"
+msgstr ""
+
+#: includes/class-dgti-strings.php:132
+msgid "Unit price inc GST"
+msgstr ""
+
+#: includes/class-dgti-strings.php:133
+msgid "Unit price ex GST"
+msgstr ""
+
+#: includes/class-dgti-strings.php:134
+msgid "Unit price"
+msgstr ""
+
+#: includes/class-dgti-strings.php:136
+msgid "Amount inc GST"
+msgstr ""
+
+#: includes/class-dgti-strings.php:137
+msgid "Amount"
+msgstr ""
+
+#: includes/class-dgti-strings.php:138
+msgid "Total excluding GST"
+msgstr ""
+
+#: includes/class-dgti-strings.php:140
+msgid "Total including GST"
+msgstr ""
+
+#: includes/class-dgti-strings.php:142
+msgid "Amount paid"
+msgstr ""
+
+#: includes/class-dgti-strings.php:143
+msgid "Balance due"
+msgstr ""
+
+#: includes/class-dgti-strings.php:144
+msgid "Payment method"
+msgstr ""
+
+#: includes/class-dgti-strings.php:146
+msgid "PAID"
+msgstr ""
+
+#: includes/class-dgti-strings.php:147
+msgid "Reason"
+msgstr ""
+
+#: includes/class-dgti-strings.php:148
+msgid "Refund excluding GST"
+msgstr ""
+
+#: includes/class-dgti-strings.php:149
+msgid "GST adjustment"
+msgstr ""
+
+#: includes/class-dgti-strings.php:150
+msgid "Total refund including GST"
+msgstr ""
+
+#: includes/class-dgti-strings.php:151
+msgid "Total refund"
+msgstr ""
+
+#: includes/class-dgti-strings.php:152
+msgid "Reduction excluding GST"
+msgstr ""
+
+#: includes/class-dgti-strings.php:153
+msgid "Total reduction including GST"
+msgstr ""
+
+#: includes/class-dgti-strings.php:154
+msgid "Total reduction"
+msgstr ""
+
+#: includes/class-dgti-strings.php:156
+msgid "Discount"
+msgstr ""
+
+#: includes/class-dgti-strings.php:157
+msgid "SKU"
+msgstr ""
+
+#: includes/class-dgti-strings.php:158
+msgid "Page"
+msgstr ""
+
+#: includes/class-dgti-strings.php:159
+msgid "of"
+msgstr ""

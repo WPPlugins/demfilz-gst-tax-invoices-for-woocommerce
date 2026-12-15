@@ -1,0 +1,95 @@
+/* Demfilz GST Tax Invoices admin styles. */
+.dgti-logo-preview img {
+	display: block;
+	max-width: 220px;
+	max-height: 80px;
+	margin: 0 0 8px;
+	border: 1px solid #dcdcde;
+	background: #fff;
+	padding: 4px;
+}
+
+.dgti-doc-list {
+	margin: 0 0 8px;
+}
+
+.dgti-doc-list li {
+	margin: 0 0 8px;
+}
+
+.dgti-warn {
+	border-left: 3px solid #dba617;
+	padding: 4px 8px;
+	background: #fcf9e8;
+}
+
+.column-dgti_invoice {
+	width: 9em;
+}
+
+.dgti-none {
+	color: #a7aaad;
+}
+
+.dgti-register .dgti-filter {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px 12px;
+	align-items: center;
+	margin: 16px 0;
+}
+
+.dgti-sums {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+	gap: 12px;
+	margin: 0 0 8px;
+}
+
+.dgti-sums > div {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	padding: 12px 14px;
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+}
+
+.dgti-sums span {
+	color: #50575e;
+	font-size: 12px;
+}
+
+.dgti-sums strong {
+	font-size: 20px;
+	line-height: 1.3;
+}
+
+.dgti-sums em {
+	color: #50575e;
+	font-style: normal;
+}
+
+.dgti-sums .dgti-sum-net {
+	border-color: #2271b1;
+}
+
+.dgti-table .num {
+	text-align: right;
+	white-space: nowrap;
+}
+
+.dgti-chip {
+	display: inline-block;
+	margin-left: 6px;
+	padding: 0 6px;
+	border-radius: 9px;
+	background: #f0f0f1;
+	font-size: 11px;
+	line-height: 18px;
+}
+
+.dgti-pages {
+	margin-top: 12px;
+}
